@@ -123,7 +123,8 @@
         "holidays",
         "python-dateutil"
       ],
-      "groupName": "holidays"
+      "groupName": "holidays",
+      "separateMajorMinor": false
     },
     {
       "matchPackageNames": [
