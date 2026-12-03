@@ -118,6 +118,14 @@
       "groupName": "graphql"
     },
     {
+      "description": "holidays 0.110 needs python-dateutil 4, and services/api pins both, so they must move in one PR. Both are blocked until botocore allows python-dateutil 4 (it requires <3.0.0 as of 1.44.18).",
+      "matchPackageNames": [
+        "holidays",
+        "python-dateutil"
+      ],
+      "groupName": "holidays"
+    },
+    {
       "matchPackageNames": [
         "httpcore2",
         "httpx2"
