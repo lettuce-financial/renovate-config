@@ -80,11 +80,10 @@
       "allowedVersions": "!/^5.1.0$/"
     },
     {
-      "description": "MotherDuck does not support DuckDB 2.x yet (LTC-11668). Remove allowedVersions once it does.",
+      "description": "Wait 14 days so MotherDuck can support a new DuckDB release before we take it (LTC-11668, LTC-11670).",
       "matchPackageNames": [
         "duckdb"
       ],
-      "allowedVersions": "<2",
       "minimumReleaseAge": "14 days"
     },
     {
